@@ -1,6 +1,7 @@
-# 📘 Lab04 - Campus Staff Payment System
+Lab04 - Campus Staff Payment System
 
-## 📌 Project Overview
+Project Overview
+
 This project is a Java-based application developed using Maven. It simulates a Campus Staff Payment System that manages different types of university staff and calculates their monthly payments.
 
 The system demonstrates core Object-Oriented Programming (OOP) concepts such as:
@@ -11,7 +12,7 @@ The system demonstrates core Object-Oriented Programming (OOP) concepts such as:
 - Static members
 - Final classes and methods
 
-## 🏗️ Project Structure
+Project Structure
 Lab04/
  └── mavenproject1/
      ├── pom.xml
@@ -23,13 +24,13 @@ Lab04/
          ├── UniversityPolicy.java
          └── Mavenproject1.java
 
-## ⚙️ Technologies Used
+Technologies Used
 - Java (JDK 25)
 - Maven
 
-## 👨‍💻 Classes Description
+Classes Description
 
-### 🔹 StaffMember (Abstract Class)
+StaffMember (Abstract Class)
 - Base class for all staff members
 - Contains common attributes:
   - Full Name
@@ -40,21 +41,21 @@ Lab04/
   - Static staff counter
   - Final method for displaying basic details
 
-### 🔹 Lecturer (Subclass)
+Lecturer (Subclass)
 - Extends StaffMember
 - Attributes:
   - Course count
   - Payment per course
 - Calculates salary based on number of courses
 
-### 🔹 LabAssistant (Subclass)
+LabAssistant (Subclass)
 - Extends StaffMember
 - Attributes:
   - Hours worked
   - Hourly rate
 - Calculates salary based on hours worked
 
-### 🔹 UniversityPolicy (Final Class)
+UniversityPolicy (Final Class)
 - Stores university-wide constants:
   - University name
   - Bonus rate
@@ -62,7 +63,7 @@ Lab04/
   - Policy display method
   - Bonus calculation method
 
-### 🔹 Lab04Main (Main Class)
+Lab04Main (Main Class)
 - Entry point of the program
 - Creates objects of Lecturer and LabAssistant
 - Displays:
@@ -70,31 +71,3 @@ Lab04/
   - Individual payments
   - Total payment
   - Staff count
-
-## ▶️ How to Run
-
-### Using Maven:
-mvn compile
-mvn exec:java
-
-### Using IDE:
-1. Open project in IntelliJ / NetBeans / Eclipse
-2. Run Lab04Main.java
-
-## 📊 Sample Features
-- Add staff members
-- Calculate individual salaries
-- Display total salary expenditure
-- Count total staff members
-- Apply university policies
-
-## 🎯 Learning Outcomes
-This project helps to understand:
-- Abstract classes and method overriding
-- Use of final and static keywords
-- Real-world OOP modeling
-- Code organization using Maven
-
-## 📎 Notes
-- Mavenproject1.java is empty and not used
-- Bonus calculation exists but not applied in main logic
